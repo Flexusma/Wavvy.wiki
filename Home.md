@@ -26,4 +26,6 @@
 6. Have fun! 🎆 😄 (you can create invite links also by executing the `about` command, which will include a invite link at the top of the message.
 
 
+## If you have any questions, feel free to contact `Flexusma#7419` for further help ^o^
+
 
